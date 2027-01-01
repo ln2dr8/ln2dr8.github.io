@@ -1,0 +1,1 @@
+window.Lina_KEY = "AIzaSyATrsNRXLxUfdKNYBXdWRH2TXN06ZFeU6k"
